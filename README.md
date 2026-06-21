@@ -1,16 +1,62 @@
-## Hi there 👋
+# Amir Salikhov
 
-<!--
-**managioX/managioX** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Senior QA Engineer with experience in complex B2B integration systems.
 
-Here are some ideas to get you started:
+I started my career in technical support and progressed to Senior QA, gaining expertise in software quality, business processes, and large-scale system integrations.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Currently responsible for testing an integration platform that connects manufacturing enterprises with government tracking systems across multiple countries.
+
+## Core Expertise
+
+* API Testing (Postman, Fiddler)
+* Integration Testing
+* End-to-End Business Flows
+* SQL Data Validation
+* Regression Testing
+* Test Documentation
+* Defect Analysis
+
+## Tools & Technologies
+
+* Postman
+* Fiddler
+* SQL
+* Cypress
+* Kubernetes
+* Concourse
+* Harbor
+* Jira
+* TestIT
+* Git
+
+## Professional Background
+
+### Senior QA Engineer
+
+Own testing activities for integration modules and complex business scenarios involving import, production, tolling, and manufacturing processes.
+
+### Previous Roles
+
+* QA Engineer
+* Junior QA Engineer
+* Technical Support Engineer
+
+## Domain Knowledge
+
+* Manufacturing Software
+* Supply Chain Processes
+* Government Compliance Integrations
+* Production Tracking Systems
+* Enterprise B2B Platforms
+
+## Education
+
+Shenzhen MSU-BIT University
+
+Chinese Language Diploma (Expected 2027)
+
+## Languages
+
+* Russian
+* English
+* Chinese

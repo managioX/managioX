@@ -38,5 +38,5 @@ Shenzhen MSU-BIT University, B.A. Chinese Language (2027)
 ## Languages
 
 * Russian — native
-* English — IELTS 7.0
+* English — IELTS 7.5
 * Mandarin Chinese — HSK 5
